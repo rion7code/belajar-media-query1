@@ -1,0 +1,31 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/*Mobile*/
+@media only screen and
+(min-width:480px) {
+    h1{
+        font-size: xx-small;
+    }
+    p{} 
+}
+/*tablet*/
+@media only screen and
+(min-width:768px) {
+    h1 {
+        font-size: medium;
+    }
+    p{}
+
+}
+/*pc*/
+@media only screen and
+(min-width:1200px) {
+    h1{
+        font-size: xx-large;
+    }
+    p{}
+
+}
+
